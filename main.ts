@@ -1,0 +1,1 @@
+import{readdirSync as d,readFileSync as r,writeFileSync as w}from'fs';for(let s of d('/input'))w('/output/'+s.replace('.in','.out'),(''+r('/input/'+s)).replace(/[a-z]/gi,c=>c<'a'?c.toLowerCase():c.toUpperCase()).replace(/\n*$/,'\n'))
